@@ -37,7 +37,7 @@ claude
 
 Without an argument and with no issue in progress, Claude proposes one that fits your interests and level, preferring issues labeled `good first issue` or `help wanted` that are not already taken. If an issue needs something you haven't learned yet, it teaches that first as a smaller problem, then returns to the issue. It works on one issue at a time: starting a new one asks whether to pause the current one.
 
-The skill only runs when invoked; Claude does not trigger it on its own. On the first run in a new directory, it asks which language you want to be taught in and which language you want the videos in (`NOTES.md`). The issue is the goal, so there is no separate mission to set. Once the issue is chosen, it asks only what you know of the programming language and tools that issue uses. The workspace then grows as follows:
+The skill only runs when invoked; Claude does not trigger it on its own. On the first run in a new directory, it asks which language you want to be taught in and which language you want the videos in (`NOTES.md`). The issue is the goal, so there is no separate mission to set. Once the issue is chosen, it asks only what you know of the programming language and tools that issue uses. If you ask it to propose an issue, it first asks your interests and general level (terminal, git, languages) so it can pick one that fits. The workspace then grows as follows:
 
 ```
 NOTES.md            preferences, prior knowledge, interests, issue in progress
