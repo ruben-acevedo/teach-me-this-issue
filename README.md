@@ -1,6 +1,6 @@
-# teach-me
+# teach-me-this-issue
 
-A [Claude Code](https://claude.com/claude-code) skill for learning to work on real open source issues. Claude acts as a teacher, not as the one who writes the fix: it walks you through understanding the issue, planning and implementing the fix, and verifying it, and it keeps track of what you have learned across sessions.
+A [Claude Code](https://claude.com/claude-code) skill for learning to fix real open source issues. You give it an issue; Claude acts as a teacher instead of writing the fix. It walks you through understanding the issue, planning and implementing the fix, and verifying it, and it keeps track of what you have learned across sessions.
 
 ## How it works
 
@@ -17,7 +17,7 @@ Each session starts by reading your mission, notes and learning records, and it 
 ## Install
 
 ```sh
-git clone https://github.com/ruben-acevedo/teach-me ~/.claude/skills/teach-me
+git clone https://github.com/ruben-acevedo/teach-me-this-issue ~/.claude/skills/teach-me-this-issue
 ```
 
 ## Usage
@@ -27,10 +27,17 @@ Run it from the directory you want to use as the learning workspace:
 ```sh
 mkdir ~/learning && cd ~/learning
 claude
-> /teach-me
 ```
 
-The skill only runs when invoked; Claude does not trigger it on its own. On the first run it asks what you are learning for and writes `MISSION.md`. The workspace then grows as follows:
+```
+/teach-me-this-issue https://github.com/owner/repo/issues/123   # start this issue
+/teach-me-this-issue owner/repo#123                             # same, short form
+/teach-me-this-issue                                            # continue the issue in progress
+```
+
+Without an argument and with no issue in progress, Claude proposes one that fits your goal and level, preferring issues labeled `good first issue` or `help wanted` that are not already taken. If an issue needs something you haven't learned yet, it teaches that first as a smaller problem, then returns to the issue. It works on one issue at a time: starting a new one asks whether to pause the current one.
+
+The skill only runs when invoked; Claude does not trigger it on its own. On the first run in a new directory, it asks what you are learning for (`MISSION.md`), what you already know and which language you want to be taught in (`NOTES.md`). The workspace then grows as follows:
 
 ```
 MISSION.md          goal; every lesson is tied to it
