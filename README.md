@@ -32,7 +32,7 @@ claude
 ```
 /teach-me-this-issue https://github.com/owner/repo/issues/123   # start this issue
 /teach-me-this-issue owner/repo#123                             # same, short form
-/teach-me-this-issue                                            # continue the issue in progress
+/teach-me-this-issue                                            # continue the issue in progress, or scan for a new one
 ```
 
 Without an argument and with no issue in progress, Claude asks whether you want it to scan for issues. If you do, it shows 3–5 that fit your interests and level: open, unassigned, with no open PR and nobody claiming them in the comments, preferring `good first issue` or `help wanted` labels and projects that still merge outside PRs. If an issue needs something you haven't learned yet, it teaches that first as a smaller problem, then returns to the issue. It works on one issue at a time: starting a new one asks whether to pause the current one.

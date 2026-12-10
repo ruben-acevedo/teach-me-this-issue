@@ -27,7 +27,7 @@ The current directory is the teaching workspace:
 2. Read `NOTES.md` and every learning record.
 3. **Pick the issue:**
    - **An issue was passed as the argument:** if another issue is in progress, ask whether to pause it (keep it in `NOTES.md` as paused) or finish it first. Check the new issue is open, unassigned, not linked to an open PR and not claimed in the comments; if it fails any, say so and let them decide. Then read it and its discussion, and record it in `NOTES.md` as the issue in progress.
-   - **No argument, issue in progress:** continue it from where `NOTES.md` left off.
+   - **No argument, issue in progress:** ask whether to continue it or scan for a new one. To continue, pick up from where `NOTES.md` left off. To scan, keep the current one in `NOTES.md` as paused and scan as below.
    - **No argument, no issue in progress:** ask whether they want you to scan for issues, or would rather paste one. If they paste one, handle it as an argument. If they want the scan:
      - If `NOTES.md` does not say which projects or areas interest them, or their general level (terminal, git, languages), ask and record it: you need both to pick.
      - Search for issues that are open, unassigned, not linked to an open PR, not claimed in the comments ("I'll take this"), and reproducible, preferring newcomer labels (`good first issue`, `help wanted`) and projects that recently merged PRs from outside contributors.
