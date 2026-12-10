@@ -6,13 +6,13 @@ A [Claude Code](https://claude.com/claude-code) skill for learning to fix real o
 
 Each session follows Pólya's four steps from *How to Solve It*: understand, plan, carry out, look back. It works on one issue at a time, and the skill enforces a few rules:
 
-- **Concrete first.** The bug is shown as observable behavior (input, output, keystrokes) before any code or line number.
+- **Concrete first.** The bug is shown as observable behavior (input, command or call, output) before any code or line number.
 - **You propose first.** Claude asks for your approach before showing a solution. When you are stuck, it asks a narrower question instead of answering.
 - **Retrieval.** After each concept, there is one short question to answer from memory.
 - **Verify by running.** Claims are checked by running them: break the code, watch the test fail, restore, confirm `git status` is clean. Documentation claims are tested too.
 - **Evidence-based progress.** A learning record is written only when you answer correctly or produce a working change. Having covered a topic is not enough.
 
-Each session starts by reading your mission, notes and learning records, and it picks the next step one level above the latest record.
+Each session starts by reading your notes and learning records, and it picks the next step one level above the latest record.
 
 ## Install
 
@@ -35,14 +35,14 @@ claude
 /teach-me-this-issue                                            # continue the issue in progress
 ```
 
-Without an argument and with no issue in progress, Claude proposes one that fits your goal and level, preferring issues labeled `good first issue` or `help wanted` that are not already taken. If an issue needs something you haven't learned yet, it teaches that first as a smaller problem, then returns to the issue. It works on one issue at a time: starting a new one asks whether to pause the current one.
+Without an argument and with no issue in progress, Claude proposes one that fits your interests and level, preferring issues labeled `good first issue` or `help wanted` that are not already taken. If an issue needs something you haven't learned yet, it teaches that first as a smaller problem, then returns to the issue. It works on one issue at a time: starting a new one asks whether to pause the current one.
 
-The skill only runs when invoked; Claude does not trigger it on its own. On the first run in a new directory, it asks what you are learning for (`MISSION.md`), what you already know and which language you want to be taught in (`NOTES.md`). The workspace then grows as follows:
+The skill only runs when invoked; Claude does not trigger it on its own. On the first run in a new directory, it asks which language you want to be taught in and which language you want the videos in (`NOTES.md`). The issue is the goal, so there is no separate mission to set. Once the issue is chosen, it asks only what you know of the programming language and tools that issue uses. The workspace then grows as follows:
 
 ```
-MISSION.md          goal; every lesson is tied to it
-NOTES.md            preferences, prior knowledge, issue in progress
-RESOURCES.md        verified sources and communities
+NOTES.md            preferences, prior knowledge, interests, issue in progress
+projects/<repo>/    your fork of the issue's project
+RESOURCES.md        verified sources
 learning-records/   NNNN-slug.md, one per demonstrated skill
 lessons/            NNNN-slug.html, ~10 min each, with a quiz and a task
 reference/          printable cheat sheets
@@ -52,9 +52,11 @@ video/              Manim sources for narrated videos
 
 Lessons are static HTML files that cite a source for each claim. Each one ends with a task you run yourself and report back in the chat.
 
+An issue ends with your contribution: you open the PR from your fork and answer review. Claude reviews your drafts but never posts upstream for you.
+
 ## Narrated videos
 
-Optionally, a lesson can include a 2–3 minute animated video of the bug and the fix, narrated in Brazilian Portuguese or Spanish (set in `NOTES.md`). It needs:
+On request, or when you struggle to picture the problem, a lesson can include a 2–3 minute animated video of the bug (and of the fix, once you have made it), narrated in Brazilian Portuguese, Spanish or English (set in `NOTES.md`). It needs:
 
 - Python 3.12 with [uv](https://docs.astral.sh/uv/)
 - [Manim](https://www.manim.community/) and [edge-tts](https://github.com/rany2/edge-tts)
