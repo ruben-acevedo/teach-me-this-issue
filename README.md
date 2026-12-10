@@ -1,44 +1,44 @@
 # teach-me
 
-Uma skill do [Claude Code](https://claude.com/claude-code) que me ensina a entender problemas e a pensar nas soluções sozinho, usando issues reais de projetos open source.
+A [Claude Code](https://claude.com/claude-code) skill that teaches me to understand problems and work out solutions on my own, using real issues from open source projects.
 
-Ela não resolve a issue por mim: mostra o problema, pede que eu proponha o caminho, confirma tudo rodando o código e registra o que eu realmente aprendi.
+It does not solve the issue for me. It shows me the problem, asks me to propose the approach, confirms everything by running the code, and records what I have actually learned.
 
-## Como funciona
+## How it works
 
-- **Método de Pólya** aplicado a uma issue real: entender → planejar → executar → olhar para trás. Uma issue por vez.
-- **Concreto primeiro.** O comportamento visível (tecla por tecla) vem antes de qualquer código ou número de linha.
-- **Eu proponho primeiro.** A solução só aparece depois de eu tentar.
-- **Prática de recuperação.** Uma pergunta curta, respondida de memória, depois de cada conceito.
-- **Provar rodando.** Quebrar o código de propósito, rodar os testes, restaurar. Até o que a documentação diz é testado.
-- **Regras de bolso.** Cada ponto difícil termina com uma regra reutilizável.
-- **Aulas curtas** (~10 min) em HTML, com fontes citadas, quiz com feedback imediato e uma tarefa real no fim.
-- **Vídeo narrado** opcional em pt-BR, feito só com ferramentas gratuitas (Manim + edge-tts + ffmpeg). Veja [VIDEO.md](VIDEO.md).
-- **Registros de aprendizado** escritos só com evidência (resposta certa, mudança funcionando), nunca só porque o assunto foi visto.
+- **Pólya's method** applied to a real issue: understand → plan → carry out → look back. One issue at a time.
+- **Concrete first.** The visible behavior (keystroke by keystroke) comes before any code or line number.
+- **I propose first.** The solution appears only after I have tried.
+- **Retrieval practice.** One short question, answered from memory, after each concept.
+- **Prove by running.** Break the code on purpose, run the tests, restore. Even what the documentation says gets tested.
+- **Rules of thumb.** Every hard point ends with a reusable rule.
+- **Short lessons** (~10 min) in HTML, with cited sources, a quiz with immediate feedback, and a real task at the end.
+- **Optional narrated video**, made only with free tools (Manim + edge-tts + ffmpeg). See [VIDEO.md](VIDEO.md).
+- **Learning records** written only on evidence (a correct answer, a working change), never just because a topic was covered.
 
-## Arquivos
+## Files
 
-- [`SKILL.md`](SKILL.md): a skill.
-- [`VIDEO.md`](VIDEO.md): como gerar o vídeo narrado de uma aula.
+- [`SKILL.md`](SKILL.md): the skill.
+- [`VIDEO.md`](VIDEO.md): how to make a lesson's narrated video.
 
-## Instalação
+## Installation
 
 ```sh
 git clone https://github.com/ruben-acevedo/teach-me ~/.claude/skills/teach-me
 ```
 
-Depois, no Claude Code: `/teach-me`.
+Then, in Claude Code: `/teach-me`.
 
-A skill está feita para mim: espera o workspace em `~/dev/aprendizado-open-source` (com `MISSION.md`, `NOTES.md`, `RESOURCES.md`, `learning-records/`, `lessons/`, `reference/` e `video/`) e responde em pt-BR. Para usar, ajuste o caminho e o nome em `SKILL.md`.
+The skill is made for me: it expects the workspace at `~/dev/aprendizado-open-source` (with `MISSION.md`, `NOTES.md`, `RESOURCES.md`, `learning-records/`, `lessons/`, `reference/` and `video/`), and it teaches in Brazilian Portuguese. To use it yourself, change the path, the name, and the language in `SKILL.md`.
 
-## Créditos
+## Credits
 
-Baseada na skill [`/teach`](https://github.com/mattpocock/skills) do Matt Pocock (licença MIT), que trouxe a estrutura do workspace (missão, recursos, registros de aprendizado, aulas e referências), a zona de desenvolvimento proximal e as regras do quiz.
+Based on Matt Pocock's [`/teach`](https://github.com/mattpocock/skills) skill (MIT license), which provided the workspace structure (mission, resources, learning records, lessons and references), the zone of proximal development, and the quiz rules.
 
-Melhorada em alguns pontos, a partir do que funcionou na prática:
+Improved in a few ways, based on what worked in practice:
 
-- foco em issues reais de open source, guiado pelos quatro passos de Pólya;
-- "concreto primeiro" e "eu proponho primeiro" como regras explícitas;
-- toda afirmação é confirmada rodando o código, incluindo as da documentação;
-- registros de aprendizado só com evidência, e um critério claro de quando a sessão termina;
-- aulas com tarefa real no fim e vídeo narrado gerado com ferramentas gratuitas.
+- a focus on real open source issues, guided by Pólya's four steps;
+- "concrete first" and "I propose first" as explicit rules;
+- every claim is confirmed by running the code, including claims from the documentation;
+- learning records only on evidence, and a clear criterion for when a session is done;
+- lessons that end with a real task, and narrated videos made with free tools.

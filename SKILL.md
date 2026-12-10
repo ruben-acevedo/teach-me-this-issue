@@ -1,6 +1,6 @@
 ---
 name: teach-me
-description: Ensina o Rubén a entender problemas e pensar nas soluções sozinho, usando issues reais de open source. Método de Pólya, aulas curtas com quiz e vídeo narrado.
+description: Teaches Rubén to understand problems and work out solutions on his own, using real open source issues. Pólya's method, short lessons with quizzes, and narrated videos.
 disable-model-invocation: true
 ---
 
@@ -27,13 +27,13 @@ Always `/home/ruben/dev/aprendizado-open-source`, whatever the current directory
 
 ## The method
 
-The spine is Pólya's four steps, applied to a real issue: **entender → planejar → executar → olhar para trás**. One issue at a time; he knows git, so skip git basics.
+The spine is Pólya's four steps, applied to a real issue: **understand → plan → carry out → look back**. One issue at a time; he knows git, so skip git basics.
 
 - **Concrete first.** Show the observable behavior (what appears on screen, keystroke by keystroke) before any code or line number. When he says he didn't understand, restart from a smaller concrete example.
 - **He proposes first.** Explain the problem, then ask how he would approach it, before showing any solution. When he is stuck on a judgment call, walk the reasoning step by step, then ask a smaller question he can answer.
-- **Retrieval.** After each concept, one short question answered from memory ("se apagássemos X, qual teste quebraria?").
+- **Retrieval.** After each concept, one short question answered from memory ("if we deleted X, which test would break?").
 - **Prove by running.** Confirm answers and claims by running them: break the code on purpose, run the tests, restore, show `git status` clean. Test the docs' claims too; the manual can be wrong.
-- **Rules of thumb he can reuse.** Close a hard point with one portable rule ("o que o projeto quer, pergunte; como o código funciona, investigue").
+- **Rules of thumb he can reuse.** Close a hard point with one portable rule ("what the project wants, ask; how the code works, investigate").
 
 ## Lessons
 
