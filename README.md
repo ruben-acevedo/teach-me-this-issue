@@ -1,3 +1,5 @@
+![teach-me-this-issue: see the bug run, propose a fix, break it, test it, open the PR](banner.svg)
+
 # teach-me-this-issue
 
 A [Claude Code](https://claude.com/claude-code) skill for learning to fix real open source issues. You give it an issue; Claude acts as a teacher instead of writing the fix. It walks you through understanding the issue, planning and implementing the fix, and verifying it, and it keeps track of what you have learned across sessions.

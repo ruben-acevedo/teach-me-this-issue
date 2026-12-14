@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<rect width="1280" height="320" rx="16" fill="#1e1b4b"/>
+<g transform="translate(0,14)">
+<g transform="translate(170,150)">
+<circle r="78" fill="#312e81" stroke="#c7d2fe" stroke-width="10"/>
+<line x1="56" y1="56" x2="104" y2="104" stroke="#c7d2fe" stroke-width="18" stroke-linecap="square"/>
+<g fill="#f87171"><rect x="-25" y="-15" width="50" height="60"/></g>
+<rect x="-2" y="-15" width="4" height="60" fill="#1e1b4b"/>
+<rect x="-15" y="-35" width="30" height="20" fill="#facc15"/>
+<g fill="#4ade80"><rect x="-45" y="-5" width="20" height="6"/><rect x="25" y="-5" width="20" height="6"/><rect x="-45" y="15" width="20" height="6"/><rect x="25" y="15" width="20" height="6"/><rect x="-45" y="35" width="20" height="6"/><rect x="25" y="35" width="20" height="6"/><rect x="-21" y="-47" width="6" height="12"/><rect x="15" y="-47" width="6" height="12"/></g>
+</g>
+<text x="330" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" font-size="54" fill="#facc15">TEACH-ME-THIS-ISSUE</text>
+<text x="332" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#c7d2fe">LEARN BY FIXING REAL OPEN SOURCE ISSUES</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" text-anchor="middle" fill="#e0e7ff">
+<g fill="none" stroke="#4ade80" stroke-width="3"><rect x="330" y="200" width="200" height="44"/><rect x="554" y="200" width="200" height="44"/><rect x="778" y="200" width="200" height="44"/><rect x="1002" y="200" width="200" height="44"/></g>
+<text x="430" y="228">1 SEE THE BUG RUN</text><text x="654" y="228">2 PROPOSE A FIX</text><text x="878" y="228">3 BREAK IT, TEST IT</text><text x="1102" y="228">4 OPEN THE PR</text>
+<g fill="#4ade80" font-size="20"><text x="542" y="229">›</text><text x="766" y="229">›</text><text x="990" y="229">›</text></g>
+</g>
+</g>
+</svg>
